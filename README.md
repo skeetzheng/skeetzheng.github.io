@@ -16,7 +16,9 @@ Financial Technology
 ## My professional experience includes:
 
 Private Equity Intern @ Wisdomshire Asset Management
+
 Asset Management Intern @ China Industrial Securities International
+
 Assistant Marketing Manager Intern @ ICBC
 
 I am passionate about combining finance, technology and data analytics to solve real-world investment and business problems.
@@ -35,27 +37,9 @@ R
 Bloomberg Terminal
 Wind
 
-## Experience
-### Wisdomshire Asset Management
-Conducted valuation and research on convertible bonds
-Performed NAV calculations and fund performance analysis
-Developed portfolio attribution reports
-### China Industrial Securities International
-Prepared daily macroeconomic and market reports
-Conducted Hong Kong asset management industry research
-Assisted legal and compliance reviews
-### ICBC
-Conducted credit risk analysis
-Supported supply chain financing projects
-Assisted enterprise due diligence
-Projects
-AI-Powered Due Diligence Assistant
-Designed an AI-assisted due diligence solution for financial consulting and risk assessment.
-
-
-
 ## Languages
 English (Professional)
 Mandarin Chinese (Native)
+
 ## Contact
 📧 skeetzheng@gmail.com
