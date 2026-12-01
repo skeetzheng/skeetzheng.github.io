@@ -25,16 +25,27 @@ I am passionate about combining finance, technology and data analytics to solve 
 
 ## Skills
 Finance
+
 Equity Research
+
 Convertible Bond Analysis
+
 Financial Modelling
+
 Performance Attribution
+
 Risk Analysis
+
 Technical
+
 Python
+
 C++
+
 R
+
 Bloomberg Terminal
+
 Wind
 
 ## Languages
@@ -42,4 +53,7 @@ English (Professional)
 Mandarin Chinese (Native)
 
 ## Contact
-📧 skeetzheng@gmail.com
+📧 skeetzheng@gmail.com / skeetzheng@connect.hku.hk
+
+## Projects
+🔗 
